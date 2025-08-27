@@ -1,0 +1,378 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;     
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(to right, #fff 50%, #FFEAF5 50%);
+    color: black;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.button {
+    display: flex;
+    gap: 10px;
+}
+
+.button button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.main-content {
+    display: flex;
+    height: 100vh;
+}
+
+.left {
+    animation-name: left;
+    animation-duration: 2s;
+}
+
+/* @keyframes left {
+    0% {
+        transform: translateX(-100%);
+    }
+    100% {
+        transform: translateX(0);
+    }
+} */
+
+.right {
+    animation-name: right;
+    animation-duration: 2s;
+}
+/* 
+@keyframes right {
+    0% {
+        transform: translateX(100%);
+    }
+    100% {
+        transform: translateX(0);
+    }
+} */
+
+.right img {
+    animation-name: img;
+    animation-duration: 5s;
+    animation-delay: 0s;
+}
+/* 
+@keyframes img {
+    0% {
+        transform: scale(0);
+    }
+    100% {
+        transform: scale(1);
+    }
+} */
+
+.left, .right {
+    flex: 1;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.right {
+    background-color: #FFEAF5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.right img {
+    width: 80%;
+    height: auto;
+}
+
+
+.left h1 {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.left p {
+    margin-bottom: 20px;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    animation-name: button;
+    animation-duration: 2s;
+}
+
+.apply:hover, .calculator:hover, .button button:hover {
+  transform: scale(1.1);
+  background-color: #d90f72; /* Slightly darker pink */
+  color: white;
+}
+
+.apply {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 100px;
+    background-color: #ED017F;
+    color: white;
+}
+
+.calculator {
+    border: 2px solid #ED017F;
+    color: #ED017F;
+    height: 35px;
+    width: 170px;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: white;
+}
+
+.social {
+    display: flex;
+    gap: 10px;
+}
+
+.social i {
+    cursor: pointer;
+}
+
+.social i:hover {
+    color: #ED017F;
+}
+
+.content {
+    margin-top: 20px;
+}
+.text {
+    font-size: 12px;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+.card {
+    width: 230px;
+    height: 130px;
+    margin-left: 80px;
+    margin-top: 20px;
+}
+
+.card h2 {
+    font-size: 15px;
+}
+
+.card p {
+    font-size: 10px;
+    color: rgb(97, 86, 86);
+}
+
+.card i {
+    font-size: 50px;
+}
+
+.card-container {
+    display: flex;
+    margin-top: 20px;
+}
+
+.business h1 {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.business {
+    background-color: #FCE0EF;
+    padding-bottom: 20px;
+    padding-top: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    animation-name: business ;
+    animation-duration: 2s;
+}
+
+.business:hover {
+        animation: rotateScale 2s forwards;
+}
+
+
+.business-images {
+    display: flex;
+    justify-content: space-around;
+}
+
+.business-images img {
+    width: 200px;
+    height: 200px;
+}
+
+.glance {
+    display: flex;
+}
+
+.glance-image {
+    width: 50%;
+    height: 90vh;
+}
+
+.glance-image img {
+    width: 80%;
+    height: 90%;
+    padding-left: 40px;
+}
+
+.glance-text {
+    padding-top: 70px;
+}
+
+.glance-text h1 {
+    padding-bottom: 20px;
+}
+
+.glance-text h6 {
+    padding-top: 20px;
+    color: #ed0000;
+}
+
+.services-text {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.service-card {
+    font-size: 10px;
+}
+
+.arrow {
+    display: flex;
+    gap: 100px;
+    padding-top: 10px;
+}
+
+.arrow i {
+    color: #ed0000;
+    background-color: #dcb3b3;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.service-card img {
+    width: 180px;
+    height: 230px;
+    border-radius: 10px;
+}
+
+.service-cards {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* Desktop: menu-toggle waa qari */
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* Nav-links caadi ah desktop */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+
+
+@media (max-width: 768px) {
+    .main-content {
+        flex-direction: column;
+        height: 900px;
+    }
+    .buttons {
+        flex-direction: column;
+    }
+    .apply {
+        margin-bottom: 0px;
+        width: 200px;
+        height: 50px;
+    }
+    .calculator {
+        width: 200px;
+        height: 50px;
+    }
+    .social {
+        margin-top: 50px;
+    }
+    .card-container {
+        flex-direction: column;
+    }
+    .business-images {
+        flex-direction: column;
+    }
+    .business-images img {
+        margin-top: 20px;
+        width: 300px;
+        height: 300px;
+        margin-left: 10px;
+    }
+    .glance {
+        flex-direction: column;
+    }
+    .glance-image img {
+        width: 350px;
+        height: 600px;
+        padding-left: 10px;
+    }
+    .glance-text {
+        padding-left: 10px;
+    }
+    .glance-text h1 {
+        font-weight: bold;
+        font-size: 30px;
+        color: red;
+    }
+    .glance-text h6 {
+        font-size: 20px;
+        color: blue;
+    }
+    .service-card {
+        flex-direction: column;
+    }
+    .service-cards {
+      flex-direction: column;
+      margin-left: 50px;
+      
+        
+    }
+   
+}
+
+
+    
